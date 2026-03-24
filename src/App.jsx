@@ -9,6 +9,7 @@ import Certificates from './components/Certificates';
 import Terminal from './components/Terminal';
 import Resume from './components/Resume';
 import Contact from './components/Contact';
+import BackgroundEffect from './components/BackgroundEffect';
 
 const App = () => {
   const [mousePosition, setMousePosition] = useState({ x: 0, y: 0 });
@@ -32,8 +33,8 @@ const App = () => {
         }}
       />
 
-      <div className="blob blob-1"></div>
-      <div className="blob blob-2"></div>
+      <BackgroundEffect />
+      <div className="noise-overlay"></div>
 
       <Navbar activeSection={activeSection} setActiveSection={setActiveSection} />
       
